@@ -1,10 +1,10 @@
 {
-  "version": "1.2.0",
-  "tag": "v1.2.0",
-  "published": "2026-11-18T07:55:39Z",
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "published": "2026-11-26T18:00:01Z",
   "files": {
-    "apk": { "name": "JavOS-1.2.0.apk", "size": 11622366, "sha256": "adba1bd21f378f63a7b9f61cc2926e772b8cd50fa30308bd0fc713deb1f15a9a", "url": "https://github.com/ncy142/javos-download/releases/download/v1.2.0/JavOS-1.2.0.apk" },
-    "msi": { "name": "JavOS-1.2.0.msi", "size": 107090663, "sha256": "2c0bc70cd1964bf74fb067047ca8db68866ffdca3dec88091512423de659ccfb", "url": "https://github.com/ncy142/javos-download/releases/download/v1.2.0/JavOS-1.2.0.msi" },
-    "dmg": { "name": "JavOS-1.2.0.dmg", "size": 118562830, "sha256": "d01f543199db4bf2aa7ee0585b78c3618bc9eecd1f0d6ecf18dc5da5f36cd569", "url": "https://github.com/ncy142/javos-download/releases/download/v1.2.0/JavOS-1.2.0.dmg" }
+    "apk": { "name": "JavOS-1.4.0.apk", "size": 4739359, "sha256": "03a3a7af43969fcab00d29f8f422b7498ce49b7391e825547ae5033ac34be4c2", "url": "https://github.com/ncy142/javos-download/releases/download/v1.4.0/JavOS-1.4.0.apk" },
+    "msi": { "name": "JavOS-1.4.0.msi", "size": 107365099, "sha256": "9a71c5a5b62693aef3d27cfc97eccac163dec4495ee6f22095e47f75a2cd8736", "url": "https://github.com/ncy142/javos-download/releases/download/v1.4.0/JavOS-1.4.0.msi" },
+    "dmg": { "name": "JavOS-1.4.0.dmg", "size": 118789416, "sha256": "07b87a18b6b78be18adb2ddea124633a21dd067cc88bafea3b619167d89faa63", "url": "https://github.com/ncy142/javos-download/releases/download/v1.4.0/JavOS-1.4.0.dmg" }
   }
 }
